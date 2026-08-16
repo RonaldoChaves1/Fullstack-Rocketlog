@@ -1,9 +1,10 @@
 import { Router } from "express"
 
-import { UsersController } from "@/controllers/users-controller"
 import { usersRoutes } from "./users-routes"
+import { sessionsRouters } from "./sessions-routes"
 
 const routes = Router()
 routes.use("/users", usersRoutes)
+routes.use("/sessions", sessionsRouters)
 
 export { routes }
