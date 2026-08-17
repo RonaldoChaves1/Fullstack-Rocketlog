@@ -39,7 +39,7 @@ model Delivery{
   userId String @map("user_id")
   description String
 
-  Status DeliveryStatus @default(processing)
+  status DeliveryStatus @default(processing)
 
   user User @relation(fields: [userId], references: [id])
   logs DeliveryLog[]
