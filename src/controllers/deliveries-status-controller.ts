@@ -1,11 +1,6 @@
 import { Request, Response } from "express"
-import { AppError } from "@/utils/AppError"
 import { prisma } from "@/database/prisma"
-import { authConfig } from "@/configs/auth"
-import { compare } from "bcrypt"
-import { sign } from "jsonwebtoken"
 import { z } from "zod"
-import { describe } from "node:test"
 
 class DeliveriesStatusController {
     async update(request: Request, response: Response){
